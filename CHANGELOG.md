@@ -685,3 +685,10 @@ New nav bar across all SU pages:
 - Reviewed the calendar and prior week; verified November 20 World Children's Day with UNICEF and the UN.
 - Files affected: `su/weekly-ideas/2026-11-15.md`, `CHANGELOG.md`.
 - Commit reference: parent `d311b0b`; included in `Weekly content ideas 2026-11-15` (retrieve generated hash with `git log --oneline --grep="Weekly content ideas 2026-11-15"`).
+
+
+## 2026-11-23 12:11 EST - Spectrum Unlocked content research
+
+- Added sourced weekly research, upcoming observances, bounded competitor gap audit, fresh content angles and unverified-reach hashtag suggestions.
+- Files affected: `su/research/2026-11-23.md`, `CHANGELOG.md`.
+- Commit reference: parent `4464a6a`; included in `Content research 2026-11-23` (retrieve generated hash with `git log --oneline --grep="Content research 2026-11-23"`).
