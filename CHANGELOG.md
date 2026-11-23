@@ -692,3 +692,11 @@ New nav bar across all SU pages:
 - Added sourced weekly research, upcoming observances, bounded competitor gap audit, fresh content angles and unverified-reach hashtag suggestions.
 - Files affected: `su/research/2026-11-23.md`, `CHANGELOG.md`.
 - Commit reference: parent `4464a6a`; included in `Content research 2026-11-23` (retrieve generated hash with `git log --oneline --grep="Content research 2026-11-23"`).
+
+
+## 2026-11-23 12:11 EST - Weekly Spectrum Unlocked brainstorm
+
+- Added seven original ideas for November 23-29 with the requested 2/2/2/1 category mix.
+- Reviewed the calendar and prior brainstorm; verified the Thanksgiving date with OPM.
+- Files affected: `su/weekly-ideas/2026-11-23.md`, `CHANGELOG.md`.
+- Commit reference: parent `254c056`; this entry is included in `Weekly content ideas 2026-11-23` (retrieve hash with `git log --oneline --grep="Weekly content ideas 2026-11-23"`).
