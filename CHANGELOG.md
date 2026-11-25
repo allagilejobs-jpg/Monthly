@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-11-25 12:00 EST - Spectrum Unlocked research
+
+- Added sourced weekly research, verified dates, bounded competitor gaps, three fresh angles and unverified-reach hashtag suggestions.
+- Files affected: `su/research/2026-11-25.md`, `CHANGELOG.md`.
+- Commit reference: parent `cab6a8f`; included in `Content research 2026-11-25` (retrieve hash with `git log --oneline --grep="Content research 2026-11-25"`).
+
 ## 2026-11-11 12:00 ET - SU Content Research
 
 **Commit:** See `git log -- su/research/2026-11-11.md` for this entry's commit hash (self-reference avoided).
