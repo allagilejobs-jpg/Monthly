@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-29 20:00 EST - SU Weekly Content Ideas
+
+- Added seven fresh Instagram concepts for November 30 - December 6: 2 educational, 2 emotional, 2 engagement, 1 verified December 3 observance angle.
+- Checked the requested calendar and recent November brainstorms for repeats; included outlines, CTAs, hashtags, sources, and top three priorities.
+- Files affected: `su/weekly-ideas/2026-11-29.md`, `CHANGELOG.md`.
+- Commit reference: parent `07fb180`; retrieve this entry's commit hash with `git log --oneline --grep="Weekly content ideas 2026-11-29"`.
+
 ## 2026-11-25 12:00 EST - Spectrum Unlocked research
 
 - Added sourced weekly research, verified dates, bounded competitor gaps, three fresh angles and unverified-reach hashtag suggestions.
