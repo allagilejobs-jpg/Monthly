@@ -721,3 +721,11 @@ New nav bar across all SU pages:
 - Reviewed the calendar and prior brainstorm; verified the Thanksgiving date with OPM.
 - Files affected: `su/weekly-ideas/2026-11-23.md`, `CHANGELOG.md`.
 - Commit reference: parent `254c056`; this entry is included in `Weekly content ideas 2026-11-23` (retrieve hash with `git log --oneline --grep="Weekly content ideas 2026-11-23"`).
+
+
+## 2026-12-06 20:00 EST - Weekly Spectrum Unlocked brainstorm
+
+- Added seven original ideas for December 7-13 with the requested 2/2/2/1 category mix.
+- Reviewed the calendar and prior week; verified December 10 Human Rights Day with the UN.
+- Files affected: `su/weekly-ideas/2026-12-06.md`, `CHANGELOG.md`.
+- Commit reference: parent `bf7dafd`; included in `Weekly content ideas 2026-12-06` (retrieve generated hash with `git log --oneline --grep="Weekly content ideas 2026-12-06"`).
