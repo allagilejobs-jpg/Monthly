@@ -1,3 +1,9 @@
+## 2026-12-09 12:00 EST - Spectrum Unlocked content research
+
+- Added sourced weekly seasonal signals, upcoming awareness dates, bounded competitor gaps, three original angles and qualified hashtag candidates.
+- Files affected: `su/research/2026-12-09.md`, `CHANGELOG.md`.
+- Commit reference: parent `7f06ee9`; retrieve generated commit hash with `git log --oneline --grep="Content research 2026-12-09"`.
+
 ## 2026-12-02 12:00 EST - Spectrum Unlocked content research
 
 - Added sourced weekly signals, awareness dates, bounded competitor gaps, three original angles and unverified-trend hashtag candidates.
