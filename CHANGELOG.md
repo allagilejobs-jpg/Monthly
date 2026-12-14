@@ -1,3 +1,10 @@
+## 2026-12-13 20:00 EST - SU Weekly Content Ideas
+
+- Added seven original Instagram ideas for December 14-20: 2 educational, 2 emotional, 2 engagement and 1 verified December 20 solidarity angle.
+- Checked the requested calendar and December 6 brainstorm for repeats; included outlines, CTAs, hashtags and top three priorities.
+- Files affected: `su/weekly-ideas/2026-12-13.md`, `CHANGELOG.md`.
+- Commit reference: parent `c484f84`; retrieve generated hash with `git log --oneline --grep="Weekly content ideas 2026-12-13"`.
+
 ## 2026-12-09 12:00 EST - Spectrum Unlocked content research
 
 - Added sourced weekly seasonal signals, upcoming awareness dates, bounded competitor gaps, three original angles and qualified hashtag candidates.
